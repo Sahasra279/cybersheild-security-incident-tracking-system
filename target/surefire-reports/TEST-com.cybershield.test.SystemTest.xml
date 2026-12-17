@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.cybershield.test.SystemTest" time="0.554" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\target\test-classes;C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\target\classes;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\xerial\sqlite-jdbc\3.45.1.0\sqlite-jdbc-3.45.1.0.jar;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\slf4j\slf4j-simple\1.7.36\slf4j-simple-1.7.36.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12\bin"/>
+    <property name="sun.java.command" value="C:\Users\sahas\AppData\Local\Temp\surefire11958725777171457863\surefirebooter-20261118211027197_3.jar C:\Users\sahas\AppData\Local\Temp\surefire11958725777171457863 2026-11-18T21-10-26_910-jvmRun1 surefire-20261118211027197_1tmp surefire_0-20261118211027197_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\target\test-classes;C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\target\classes;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\xerial\sqlite-jdbc\3.45.1.0\sqlite-jdbc-3.45.1.0.jar;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2\org\slf4j\slf4j-simple\1.7.36\slf4j-simple-1.7.36.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\sahas"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-07-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.12"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\sahas\AppData\Local\Temp\surefire11958725777171457863\surefirebooter-20261118211027197_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12+7-LTS-205"/>
+    <property name="user.name" value="sahas"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="c:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\.m2"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\sahas\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.12"/>
+    <property name="user.dir" value="C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.12\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Java\jdk-21.0.12\bin;C:\Users\sahas\OneDrive\Desktop\cybershield-security-incident-tracking-system\tools\apache-maven-3.9.6\bin;C:\Program Files\Java\jdk-21.0.12\bin;C:/Users/sahas/.gemini/antigravity/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\sahas\AppData\Local\Microsoft\WindowsApps;C:\Users\sahas\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sahas\AppData\Local\Python\bin;C:\Users\sahas\AppData\Roaming\npm;C:\Users\sahas\AppData\Local\Programs\Antigravity IDE\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.12+7-LTS-205"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="com.cybershield.test.SystemTest.testComprehensiveTestSuite()" classname="com.cybershield.test.SystemTest" time="0.543">
+    <system-out><![CDATA[===============================================================
+CYBERSHIELD: COMPREHENSIVE RBAC & 30-INCIDENT TEST SUITE
+===============================================================
+CyberShield SQLite Database initialized successfully at: jdbc:sqlite:database\cybershield.db
+[PASS 1/10] Database connection & extended schema initialized.
+[PASS 2/10] SQLite contains 31 total security incidents (Expected >= 29).
+   -> Diverse Categories detected: 16 categories [Unauthorized Access, Social Engineering, Data Breach, Phishing, Phishing Attack, Vulnerability Exploit, Ransomware, Denial of Service, Malware, Suspicious Activity, Malware Infection, DDoS, Data Exfiltration, Vulnerability Exploitation, Other, Network Intrusion]
+   -> All 4 Severities detected: [High, Low, Medium, Critical]
+   -> All 5 Statuses detected: [Reported, Closed, Under Investigation, Resolved, In Progress, Open]
+[PASS 3/10] All 4 severities and 5 statuses verified across records.
+[PASS 4/10] PBKDF2 with HMAC-SHA256 & Salt verified successfully.
+[PASS 5/10] Multi-role authentication verified (Admin, Analyst, Lead, Hunter).
+[PASS 6/10] RBAC Service-Layer permissions strictly enforced against database roles.
+[PASS 7/10] Cross-Analyst isolation verified: Analyst cannot modify incidents of other operators.
+[PASS 8/10] Incident assignment by Administrator verified with audit logging.
+[PASS 9/10] Analyst personal workload metrics & operator activity history verified.
+[PASS 10/10] CSV Report generation verified (31 records exported to CSV).
+===============================================================
+>>> ALL 10 CYBERSHIELD SYSTEM INTEGRITY CHECKS PASSED (100%) <<<
+===============================================================
+]]></system-out>
+  </testcase>
+</testsuite>
